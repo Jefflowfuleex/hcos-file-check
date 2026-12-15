@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Cite the software version and the revision used for the comparison."
+type: software
+title: "Human Cell OS Tools — File Check"
+version: "1.0.0"
+authors:
+  - family-names: "Low"
+    given-names: "Jeff"
+    alias: "Jefflowfuleex"
+    website: "https://github.com/Jefflowfuleex"
+abstract: >-
+  A standalone Python utility to compare local files by byte count and
+  SHA-256 or verify a file against a supplied digest. Includes an in-memory
+  demonstration with invented records.
+keywords:
+  - file integrity
+  - reproducibility
+  - Python
+  - SHA-256
