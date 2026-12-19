@@ -74,4 +74,4 @@ Maintained by [Jeff Low](https://github.com/Jefflowfuleex), Singapore, as part o
 
 Low, J. (2026). *Human Cell OS Tools — File Check* (version 1.0.0) [Computer software]. Include the revision you used. See [CITATION.cff](CITATION.cff).
 
-Published for public inspection. **No open-source license is included.** Contact [Jeff Low](https://github.com/Jefflowfuleex) for reuse or distribution permissions.
+Released under the [MIT License](LICENSE).
