@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="220" viewBox="0 0 940 220" role="img"><title>A,10 and A,11 are both part of 18-byte exports. Their digest prefixes differ.</title>
+<rect x="0" y="0" width="940" height="220" rx="12" fill="#e1f2ed"/>
+<text x="34" y="41" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#133d3c">FILE CHECK    /    SAME SIZE, DIFFERENT CONTENT</text>
+<rect x="34" y="61" width="417" height="130" rx="9" fill="#ffffff"/>
+<text x="58" y="92" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#126656">ORIGINAL   ·   18 BYTES</text>
+<text x="58" y="151" font-family="monospace" font-size="39" font-weight="600" fill="#133d3c">A,</text>
+<rect x="106" y="114" width="56" height="47" rx="5" fill="#c1f1df"/>
+<text x="110" y="151" font-family="monospace" font-size="39" font-weight="700" fill="#126656">10</text>
+<text x="192" y="123" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#133d3c">SHA-256 prefix</text>
+<text x="192" y="152" font-family="monospace" font-size="24" font-weight="600" fill="#126656">dfb7b015c919</text>
+<rect x="487" y="61" width="417" height="130" rx="9" fill="#ffffff"/>
+<text x="511" y="92" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#a43e23">REVISION   ·   18 BYTES</text>
+<text x="511" y="151" font-family="monospace" font-size="39" font-weight="600" fill="#133d3c">A,</text>
+<rect x="559" y="114" width="56" height="47" rx="5" fill="#ffdeca"/>
+<text x="563" y="151" font-family="monospace" font-size="39" font-weight="700" fill="#a43e23">11</text>
+<text x="645" y="123" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" fill="#133d3c">SHA-256 prefix</text>
+<text x="645" y="152" font-family="monospace" font-size="24" font-weight="600" fill="#a43e23">38b89f17fc54</text>
+</svg>
